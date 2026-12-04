@@ -7,7 +7,7 @@ Finco is a personal finance management application, geared towards university st
 
 | Critera     	| Finco        	| MyMoney 	|
 |-------------	|--------------	|---------	|
-| Open Source 	| :checkmark:  	| :xmark: 	|
+| Open Source 	| ✅       	    | ❎       	|
 
 ## Documentation
 Finco is extensively documented using JavaDoc
