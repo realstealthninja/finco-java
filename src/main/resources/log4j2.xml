@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xml>
+
+<Configuration status="warn" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="https://logging.apache.org/xml/ns"
+	xsi:schemaLocation="https://logging.apache.org/xml/ns/ https://logging.apache.org/xml/ns/log4j-config-2.xsd">
+	<Appenders>
+		<Console name="CONSOLE" target="SYSTEM_OUT" >
+		<PatternLayout disableAnsi="false" pattern="%d{DEFAULT} [%highlight{%-5level}{DEBUG=WHITE, INFO=GREEN, WARN=YELLOW, ERROR=RED, FATAL=MAGENTA}] %c{1} - %msg%n"/>
+		</Console>
+	</Appenders>
+
+	<Loggers>
+		<Root level="TRACE">
+			<AppenderRef ref="CONSOLE" />
+		</Root>
+	</Loggers>
+</Configuration>

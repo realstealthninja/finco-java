@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+<?import site.stealthy.finco.controllers.DockPane?>
+
+<VBox spacing="8.0" fx:controller="site.stealthy.finco.controllers.DashboardController" alignment="CENTER" xmlns:fx="http://javafx.com/fxml/1">
+
+	<VBox>
+		<Text text="Dashboard"/>
+		<Text text="Test"/>
+	</VBox>
+	
+	<DockPane>
+		<Text text="My example dock pane"/>
+	</DockPane>
+</VBox>
