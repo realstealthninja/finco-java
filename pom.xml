@@ -4,6 +4,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>site.stealthy</groupId>
 	<artifactId>finco</artifactId>
+	
 	<version>0.1.0</version>
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -115,4 +116,36 @@
 			</plugin>
 		</plugins>
 	</build>
+	
+	<!-- More Project Information -->
+	<name>Finco</name>
+	<description>A personal finance management application</description>
+	<inceptionYear>2026</inceptionYear>
+	<url>https://github.com/realstealthninja/finco-java</url>
+	<licenses>
+		<license>
+			<name>GPLv3</name>
+			<url>https://www.gnu.org/licenses/gpl-3.0.txt</url>
+			<distribution>manual</distribution>
+			<comments>GNU General Public License</comments>
+		</license>
+	</licenses>
+	
+	<developers>
+		<developer>
+			<id>stealthninja</id>
+			<name>stealthninja</name>
+			<email>realstealthninja@gmail.com</email>
+			<url>https://stealthy.site</url>
+			<timezone>Asia/Kolkata</timezone>
+		</developer>
+	</developers>
+	
+	<!-- Environment Settings -->
+	<scm>
+		<connection>scm:git:https://github.com/realstealthninja/finco-java.git</connection>
+		<developerConnection>scm:git:https://github.com/realstealthninja/finco-java.git</developerConnection>
+		<tag>HEAD</tag>
+		<url>https://github.com/realstealthninja/finco-java</url>
+	</scm>
 </project>
